@@ -2,11 +2,11 @@
 
 ### Software Engineer | Backend & Full-Stack Engineering | Applied AI
 
-M.S. Computer Engineering, Virginia Tech · 3.9/4.0 GPA · May 2026
+M.S. in Computer Engineering, Virginia Tech · 3.9/4.0 GPA · May 2026
 
-I build scalable backend systems, full-stack applications, and AI-powered products. My experience spans backend engineering, distributed systems, cloud infrastructure, and production-oriented AI applications.
+I build backend services, distributed applications, and full-stack products, and bring AI capabilities into practical software systems. My experience includes Python, FastAPI, Node.js, TypeScript, React, Apache Kafka, cloud infrastructure, and LLM-powered applications.
 
-**Currently seeking:** Full-time Software Engineering opportunities across the United States.
+**Seeking:** Full-time Software Engineering opportunities across the United States.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ansharma07/)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=anshul.sharma.swe@gmail.com)
@@ -16,14 +16,14 @@ I build scalable backend systems, full-stack applications, and AI-powered produc
 
 ## 👨‍💻 About Me
 
-- 💻 3+ years of software engineering experience building and improving applications.
-- 🚀 Built and scaled full-stack products serving 10K+ users.
-- ⚙️ Experienced in backend services, REST APIs, distributed systems, and cloud technologies.
-- 🤖 Built AI applications using LLMs, RAG, knowledge graphs, and agentic workflows.
-- 🔬 Currently contributing to computer vision research at Virginia Tech.
-- 🎓 M.S. in Computer Engineering from Virginia Tech with a 3.9/4.0 GPA.
+- **Software Engineering:** 3+ years of experience building and improving backend and full-stack applications.
+- **Scale and Performance:** Worked on production platforms supporting 10,000+ users and backend services handling 6,000+ requests per day.
+- **Backend and Distributed Systems:** Experience with API development, event-driven architectures, performance optimization, and cloud-based deployments.
+- **Applied AI:** Built applications using LLMs, retrieval-augmented generation (RAG), knowledge graphs, and computer vision.
+- **Teaching and Mentoring:** Mentored 600+ students across five Virginia Tech ECE courses, including Python and C++ assignments involving data structures and algorithms.
+- **Education:** M.S. in Computer Engineering from Virginia Tech.
 
-I enjoy taking ideas from system design to implementation, solving complex engineering problems, and building reliable products that create measurable impact.
+I enjoy taking ideas from design through implementation, solving engineering problems, and building software that is reliable, useful, and maintainable.
 
 ---
 
@@ -31,175 +31,143 @@ I enjoy taking ideas from system design to implementation, solving complex engin
 
 ### 1. 🧠 [Enterprise Brain](https://github.com/ansharma07/Enterprise-Brain)
 
-**AI Engineering · GraphRAG · Agentic Systems**
+**GraphRAG · Agentic AI · Knowledge Graphs**
 
-An AI-powered enterprise knowledge platform combining LLMs, knowledge graphs, and agentic workflows to deliver grounded and explainable answers.
+A full-stack knowledge platform that ingests documents, builds a semantic knowledge graph, and answers natural-language questions using hybrid retrieval and streamed LLM responses.
 
-**Tech Stack:** Python, FastAPI, LangGraph, Neo4j, Gemini, React, Next.js, Docker.
+**Tech Stack:** Python, FastAPI, Neo4j, LangChain, LangGraph, Gemini, React, Next.js, Docker.
 
-- Designed a GraphRAG architecture combining semantic retrieval and knowledge graph relationships.
-- Implemented graph-based retrieval to provide traceable and auditable information paths.
-- Built self-correcting agentic workflows using LangGraph.
-- Implemented document ingestion and structured knowledge extraction pipelines.
-- Developed real-time response streaming and agent execution updates using Server-Sent Events (SSE).
-- Focused on improving answer reliability through structured retrieval and validation.
+- Built a GraphRAG workflow that combines vector retrieval with graph-based entity and relationship context.
+- Implemented hybrid retrieval using vector search and BM25, with relevance grading and query rewriting to improve retrieval quality.
+- Developed document-ingestion workflows that extract entities and relationships into a queryable Neo4j knowledge graph.
+- Streamed generated answers and query-processing updates to the frontend, with interactive graph visualization.
 
-[View Repository →](https://github.com/ansharma07/Enterprise-Brain)
+[View Source Code →](https://github.com/ansharma07/Enterprise-Brain)
 
-### 2. ⚡ [Real-Time Multimodal Inference Pipeline](https://github.com/ansharma07/Real-Time-Multimodal-Inference-Pipeline)
-
-**Backend Engineering · Distributed Systems · MLOps**
-
-A distributed machine learning pipeline designed for asynchronous processing, scalable inference, and model monitoring.
-
-**Tech Stack:** Python, Apache Kafka, Ray Serve, PyTorch, ResNet50, Prometheus, Grafana, Docker.
-
-- Designed an event-driven architecture using Apache Kafka to decouple data ingestion and inference.
-- Implemented concurrent model-serving workloads using Ray Serve.
-- Developed data drift detection using image embeddings and Maximum Mean Discrepancy (MMD).
-- Integrated Prometheus and Grafana for monitoring inference performance and system metrics.
-- Organized services into independently manageable components with containerized deployment.
-
-[View Repository →](https://github.com/ansharma07/Real-Time-Multimodal-Inference-Pipeline)
-
-### 3. 📝 [SyncDocs](https://github.com/ansharma07/SyncDocs)
+### 2. 📝 [SyncDocs](https://github.com/ansharma07/SyncDocs)
 
 **Full-Stack Engineering · Real-Time Collaboration**
 
-A collaborative document editor designed for simultaneous multi-user editing, rich-text formatting, and real-time synchronization.
+A collaborative document editor that supports simultaneous editing, rich-text formatting, live user presence, and synchronized document updates.
 
 **Tech Stack:** Next.js, React, TypeScript, Convex, Liveblocks, Tiptap, Clerk, Tailwind CSS.
 
-- Developed real-time collaborative editing with live cursor tracking and user presence.
-- Integrated Tiptap for rich-text editing and document formatting.
-- Implemented authentication and real-time data synchronization.
-- Optimized synchronization workflows to reduce redundant requests by 40%+.
-- Added automated testing using Vitest and Playwright.
+- Built collaborative editing with live cursor tracking and real-time user presence.
+- Integrated Tiptap for rich-text editing and Convex and Liveblocks for application data and collaboration workflows.
+- Implemented version-based conflict handling for concurrent and offline multi-device updates.
+- Used JWT-secured storage and chunked synchronization to reduce redundant network requests by 40%+.
+- Added unit and end-to-end testing with Vitest and Playwright.
 
-[View Repository →](https://github.com/ansharma07/SyncDocs)
+[View Source Code →](https://github.com/ansharma07/SyncDocs)
+
+### 3. 👁️ [CaféVision – AI-Powered Restaurant Occupancy Monitoring](https://sites.google.com/vt.edu/cafvision/home)
+
+**Computer Vision · Object Detection · Video Analytics**
+
+A Virginia Tech computer vision project that analyzes restaurant video feeds to identify people and tables and estimate whether tables are occupied or available.
+
+**Tech Stack:** Python, Detectron2, Mask R-CNN, YOLOv11, Computer Vision.
+
+- Developed an occupancy-detection pipeline to identify people and dining tables in video frames.
+- Evaluated Detectron2 with Mask R-CNN and transitioned to YOLOv11 to improve table-detection performance.
+- Estimated person-to-table proximity using the distance between detected bounding-box centers.
+- Used consecutive-frame checks to reduce false occupancy changes caused by brief movements near tables.
+- Visualized occupied and unoccupied tables with annotated video frames and occupancy counts.
+
+[Explore the CaféVision Project Website →](https://sites.google.com/vt.edu/cafvision/home)
 
 ---
 
 ## 💼 Professional Experience
 
-### Research Assistant  | Virginia Tech
+### Research Assistant (Volunteer) | Virginia Tech
 **August 2026 – Present**
 
-- Contribute to computer vision research through experiments involving object detection, 3D surface estimation, and visual tracking.
+- Conduct computer vision experiments involving object detection, 3D surface estimation, and visual tracking.
 - Organize, document, and analyze experimental results to support ongoing research.
 
-### Software Engineer | Chitkara
+### Graduate Teaching Assistant | Virginia Tech
+**January 2025 – May 2026**
+
+- Mentored 600+ students across five ECE courses, helping debug Python and C++ assignments involving data structures and algorithms.
+- Guided students through logic errors, time-complexity analysis, and the development of efficient, optimized solutions.
+- Architected a human-in-the-loop accessibility pipeline using the Google Gemini Vision API, achieving 90% alt-text accuracy and eliminating 10+ hours of manual documentation effort per week.
+
+### Software Engineer | Chitkara Educational Trust
 **March 2023 – August 2024**
 
-- Built and maintained full-stack applications using React, Node.js, MongoDB, and AWS, supporting 10K+ users.
-- Improved application load performance by 30% and contributed to maintaining 99.9% uptime.
-- Developed AI-powered developer tools and contributed to LLM-based code analysis workflows.
-- Improved development and delivery workflows, increasing delivery efficiency by 35%.
+- Scaled a production Node.js, React, and PostgreSQL platform to 10,000+ active users at 99.9% uptime.
+- Redesigned database schemas and implemented server-side caching, code splitting, and lazy loading to reduce page-load time by 30%.
+- Built Python and Bash developer tools integrated with Docker and Jenkins CI/CD, accelerating feature delivery by 35%.
+- Developed LLM-assisted static-analysis and code-review workflows to automate code inspection and generate actionable recommendations.
 
-### Software Engineer | Korecent
-**January 2021 – February 2023**
+### Software Engineer | Korecent Solutions
+**August 2021 – March 2023**
 
-- Developed Python backend services and APIs supporting approximately 6K requests per day.
-- Improved API response latency by 30% through backend performance optimization.
-- Reduced monthly infrastructure costs by approximately $8K through system and resource optimization.
-- Contributed to scalable backend services and deployment workflows.
+- Developed and optimized Python and FastAPI backend services handling 6,000+ requests per day.
+- Reduced API latency by 30% through backend performance optimization.
+- Containerized applications with Docker and Kubernetes and automated deployment workflows with Jenkins CI/CD, contributing to approximately $8K/month in infrastructure cost savings.
 
-### Software Engineering Intern | IIT Kanpur
+### Research Intern | Indian Institute of Technology (IIT) Kanpur
 **April 2020 – June 2020**
 
-- Worked on real-time communication applications using WebRTC.
-- Contributed to application development, feature implementation, and debugging.
+- Engineered a fault-tolerant peer-to-peer streaming architecture using WebRTC and JavaScript.
+- Implemented tree-based multicast and torrent-inspired relay mechanisms, improving stream continuity by 35% under peer churn and low-bandwidth conditions.
+- Worked on peer routing and OAuth-secured communication.
 
 ---
 
 ## 🛠️ Technical Skills
 
-**Languages**
+**Programming Languages**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+Python · Java · C++ · TypeScript · JavaScript · SQL
 
-**Backend & APIs**
+**Backend & Distributed Systems**
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
+FastAPI · Spring Boot · Node.js · REST APIs · Apache Kafka · WebRTC · Distributed Systems
 
-**Frontend**
+**Frontend Development**
 
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+React · Next.js · Redux · HTML5 · CSS3 · Tailwind CSS
 
 **AI & Machine Learning**
 
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![Neo4j](https://img.shields.io/badge/Neo4j-008CC1?style=flat-square&logo=neo4j&logoColor=white)
+PyTorch · LangChain · LangGraph · RAG · GraphRAG · Gemini Vision API · Detectron2 · Mask R-CNN · YOLOv11 · Computer Vision
 
-LLM Applications · RAG · GraphRAG · LangChain · LangGraph · AI Agents · Knowledge Graphs · Computer Vision · Object Detection
+**Databases & Data Processing**
 
-**Databases**
+PostgreSQL · MongoDB · Snowflake · Apache Spark · Apache Airflow · Neo4j · Convex
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+**Cloud & DevOps**
 
-PostgreSQL · MongoDB · MySQL · Redis · Neo4j · Convex
+AWS (EC2, Lambda, RDS, S3) · Google Cloud Platform · Docker · Kubernetes · Jenkins · CI/CD · Git
 
-**Cloud, DevOps & Tools**
+**Core Computer Science & Software Engineering**
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-AWS · Google Cloud · Docker · Kubernetes · Jenkins · CI/CD · Linux · Git · GitHub · REST APIs · WebSockets · SSE
+Data Structures & Algorithms · Object-Oriented Design · System Design · API Design · Time-Complexity Analysis · Test-Driven Development · Unit Testing · Integration Testing · Jest · Vitest · Playwright
 
 ---
 
 ## 🎓 Education
 
 ### Virginia Tech
+
 **Master of Science in Computer Engineering**
 
-May 2026 · GPA: 3.9/4.0
+August 2024 – May 2026 · GPA: 3.9/4.0
 
-### Jawaharlal Nehru Government Engineering College
+### Jawaharlal Nehru Government Engineering College (JNGEC)
+
 **Bachelor of Technology in Electronics and Communication Engineering**
 
-2017 – 2021
-
----
-
-## 💡 Engineering Interests
-
-- Designing scalable backend services and distributed systems.
-- Building reliable APIs and optimizing application performance.
-- Developing production-oriented AI and LLM-powered applications.
-- Exploring agentic architectures, RAG, and knowledge graphs.
-- Building end-to-end products with modern full-stack technologies.
+August 2017 – May 2021
 
 ---
 
 ## 🤝 Let's Connect
 
-I'm always interested in connecting with software engineers, founders, recruiters, and teams building impactful technology.
-
-**Open to full-time Software Engineering opportunities across the United States.**
+I enjoy connecting with engineers, founders, and teams building useful software. I'm currently interested in backend, full-stack, and applied AI engineering opportunities.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Anshul_Sharma-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ansharma07/)
 [![Email](https://img.shields.io/badge/Email-Get_in_Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=anshul.sharma.swe@gmail.com)
