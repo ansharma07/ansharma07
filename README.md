@@ -82,7 +82,7 @@ A collaborative document editor designed for simultaneous multi-user editing, ri
 
 ## 💼 Professional Experience
 
-### Research Assistant (Volunteer) | Virginia Tech
+### Research Assistant  | Virginia Tech
 **August 2026 – Present**
 
 - Contribute to computer vision research through experiments involving object detection, 3D surface estimation, and visual tracking.
