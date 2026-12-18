@@ -117,35 +117,83 @@ A Virginia Tech computer vision project that analyzes restaurant video feeds to 
 
 ---
 
+
 ## 🛠️ Technical Skills
 
-**Programming Languages**
+### 👨‍💻 Programming Languages
 
-Python · Java · C++ · TypeScript · JavaScript · SQL
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="42" alt="Python" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="42" alt="Java" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="42" alt="C++" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="42" alt="JavaScript" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="42" alt="TypeScript" />
+</p>
 
-**Backend & Distributed Systems**
+### 🎨 Frontend Development
+
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="42" alt="React" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="42" alt="Next.js" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg" height="42" alt="Redux" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="42" alt="HTML5" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="42" alt="CSS3" />
+</p>
+
+React · Next.js · Redux · Tailwind CSS
+
+### ⚙️ Backend & Distributed Systems
+
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="42" alt="Node.js" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" height="42" alt="Express" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="42" alt="Spring Boot" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" height="42" alt="FastAPI" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apachekafka/apachekafka-original.svg" height="42" alt="Apache Kafka" />
+</p>
 
 FastAPI · Spring Boot · Node.js · REST APIs · Apache Kafka · WebRTC · Distributed Systems
 
-**Frontend Development**
+### 🤖 AI, Machine Learning & Computer Vision
 
-React · Next.js · Redux · HTML5 · CSS3 · Tailwind CSS
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" height="42" alt="PyTorch" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" height="42" alt="OpenCV" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="42" alt="Pandas" />
+</p>
 
-**AI & Machine Learning**
+LangChain · LangGraph · RAG · GraphRAG · AI Agents · Gemini Vision API · Detectron2 · Mask R-CNN · YOLOv11 · Computer Vision
 
-PyTorch · LangChain · LangGraph · RAG · GraphRAG · Gemini Vision API · Detectron2 · Mask R-CNN · YOLOv11 · Computer Vision
+### 🗄️ Databases & Data Processing
 
-**Databases & Data Processing**
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="42" alt="PostgreSQL" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="42" alt="MongoDB" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="42" alt="MySQL" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" height="42" alt="Redis" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/neo4j/neo4j-original.svg" height="42" alt="Neo4j" />
+</p>
 
-PostgreSQL · MongoDB · Snowflake · Apache Spark · Apache Airflow · Neo4j · Convex
+PostgreSQL · MongoDB · Snowflake · Apache Spark · Apache Airflow · Convex
 
-**Cloud & DevOps**
+### ☁️ Cloud, DevOps & Tools
 
-AWS (EC2, Lambda, RDS, S3) · Google Cloud Platform · Docker · Kubernetes · Jenkins · CI/CD · Git
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="42" alt="Docker" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" height="42" alt="Kubernetes" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jenkins/jenkins-original.svg" height="42" alt="Jenkins" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" height="42" alt="Google Cloud" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" height="42" alt="Bash" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="42" alt="Git" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="42" alt="Linux" />
+</p>
 
-**Core Computer Science & Software Engineering**
+AWS (EC2, Lambda, RDS, S3) · GCP · Docker · Kubernetes · Jenkins · CI/CD · Linux · Git · GitHub
 
-Data Structures & Algorithms · Object-Oriented Design · System Design · API Design · Time-Complexity Analysis · Test-Driven Development · Unit Testing · Integration Testing · Jest · Vitest · Playwright
+### 🧩 Core Computer Science
+
+Data Structures & Algorithms · Object-Oriented Design · System Design · API Design · Time-Complexity Analysis · TDD · Unit Testing · Integration Testing · Jest · Vitest · Playwright
+
 
 ---
 
